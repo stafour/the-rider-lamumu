@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rider: Lamumu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Tam Sayfa Başlangıç Ekranı -->
+    <div id="startScreen">
+        <h1 class="main-title">The Rider: Lamumu</h1>
+        <button id="startButton" class="start-button">START</button>
+
+        <!-- YENİ: Sosyal Medya Bilgileri -->
+        <div class="social-links">
+            <p>X: @ankaragucsuz</p>
+            <p>Discord: stafour</p>
+        </div>
+    </div>
+
+    <!-- Oyun Konteyneri (Başlangıçta gizli) -->
+    <div class="game-container">
+        
+        <div class="title-container">
+            <img src="logo1.png" alt="Logo 1" class="logo">
+            <h1>The Rider: Lamumu</h1>
+            <img src="logo2.png" alt="Logo 2" class="logo">
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Oyun Bitti Ekranı -->
+        <div id="gameOverScreen" class="overlay hidden">
+            <div class="overlay-content">
+                <h2>OYUN BİTTİ</h2>
+                <p>Skorun: <span id="finalScore">0</span></p>
+                <button id="restartButton">TEKRAR DENE</button>
+            </div>
+        </div>
+
+        <p class="instructions">
+            Hareket: <strong>W, A, S, D</strong> | Ateş: <strong>SPACE</strong>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
